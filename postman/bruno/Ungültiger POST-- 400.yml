@@ -1,0 +1,23 @@
+info:
+  name: Ungültiger POST-> 400
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/games"
+  body:
+    type: json
+    data: |-
+      {
+        "title": "",
+        "releaseDate": "2999-01-01"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
